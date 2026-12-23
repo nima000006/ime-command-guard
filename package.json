@@ -1,0 +1,28 @@
+{
+  "name": "ime-command-guard",
+  "version": "1.0.0",
+  "description": "A standalone interaction lab for IME-aware keyboard commands",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "build": "node build.mjs",
+    "typecheck": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@sparticuz/chromium": "158.0.1",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "esbuild": "0.28.2",
+    "playwright": "1.66.1",
+    "typescript": "7.1.2"
+  }
+}

@@ -1,0 +1,28 @@
+
+> ime-command-guard@1.0.0 test
+> node --test tests/*.test.mjs
+
+Chromium 158.0.8127.0
+✔ real keyboard plain Enter and Shift+Enter (686.375696ms)
+✔ simulated Safari ordering guarded vs deliberately faulty control (1245.685201ms)
+✔ synthetic stale composition followed by ordinary Escape guarded vs faulty (1081.248491ms)
+CDP composition trace: Event	Key	isComposing	keyCode	Source	Decision
+compositionstart	—	—	—	Browser	composition started
+keydown	Enter	true	13	Browser	IME owns key
+✔ Chromium CDP composition and browser keyboard Enter (465.22656ms)
+guarded CDP removal trace: Event	Key	isComposing	keyCode	Source	Decision
+compositionstart	—	—	—	Browser	composition started
+keydown	Escape	false	27	Browser	dismiss
+buggy CDP removal trace: Event	Key	isComposing	keyCode	Source	Decision
+compositionstart	—	—	—	Browser	composition started
+keydown	Escape	false	27	Browser	IME owns key
+✔ Chromium CDP composition then removed editor; ordinary Escape still dismisses (855.036654ms)
+✔ offline file entry, desktop and mobile layouts (1272.309625ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6374.496529
